@@ -1,0 +1,25 @@
+package main
+
+import (
+	"bufio"
+	"cewkrupa/aoc2026/util"
+	"fmt"
+	"os"
+)
+
+func main() {
+	util.Init(one, two)
+}
+
+func one(file *os.File) {
+	fmt.Println("ONE")
+	scanner := bufio.NewScanner(file)
+
+	for scanner.Scan() {
+		fmt.Println(scanner.Text())
+	}
+}
+
+func two(file *os.File) {
+	fmt.Println("TWO")
+}
